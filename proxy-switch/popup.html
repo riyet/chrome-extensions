@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Proxy Manager</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>Proxy Manager</h1>
+      <button id="settings-btn" class="settings-btn" title="Manage proxy profiles">⚙️</button>
+    </header>
+
+    <div class="ip-section">
+      <label>Current IP:</label>
+      <div id="ip-address" class="ip-display">Loading...</div>
+      <button id="refresh-ip-btn" class="small-btn">Refresh</button>
+    </div>
+
+    <div class="proxy-section">
+      <label for="proxy-select">Select Proxy Profile:</label>
+      <select id="proxy-select">
+        <option value="">No Proxy</option>
+      </select>
+    </div>
+
+    <div class="toggle-section">
+      <label for="proxy-toggle">Enable Proxy:</label>
+      <label class="switch">
+        <input type="checkbox" id="proxy-toggle">
+        <span class="slider"></span>
+      </label>
+    </div>
+
+    <div class="profile-info">
+      <h3>Profile Details</h3>
+      <div id="profile-details">
+        <p>Select a profile to view details</p>
+      </div>
+    </div>
+
+    <div class="action-buttons">
+      <button id="apply-btn" class="btn">Apply Proxy</button>
+      <button id="clear-btn" class="btn btn-secondary">Clear Proxy</button>
+    </div>
+
+    <footer>
+      <p id="status-message" class="status"></p>
+    </footer>
+  </div>
+
+  <script src="popup.js"></script>
+</body>
+</html>
